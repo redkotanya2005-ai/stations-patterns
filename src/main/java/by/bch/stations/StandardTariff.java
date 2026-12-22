@@ -1,6 +1,6 @@
 package by.bch.stations;
 
-/** Обычный тариф: фиксированная ставка за вагон. */
+/** Стандартный тариф: фиксированная ставка за вагон. */
 public class StandardTariff implements TariffStrategy {
     @Override
     public double cost(int wagons) {

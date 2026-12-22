@@ -1,6 +1,6 @@
 package by.bch.stations;
 
-/** Создаёт станции нужного типа по заданным параметрам. */
+/** Фабрика создает станции нужного типа с заданными параметрами. */
 public class StationFactory {
 
     public static Station create(StationType type, String name) {

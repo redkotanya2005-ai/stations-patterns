@@ -5,11 +5,11 @@ import java.util.ArrayList;
 import java.util.List;
 import org.junit.jupiter.api.Test;
 
-/** Проверка найденных шаблонов: фабрика, наблюдатель, стратегия. */
+/** ???????? ??????? ????????: ???????, ???????????, ?????????. */
 class PatternsTest {
     @Test
     void factoryCreatesTracks() {
-        assertEquals(20, StationFactory.create(StationType.SORTING, "А").getTracks());
+        assertEquals(20, StationFactory.create(StationType.SORTING, "X").getTracks());
     }
 
     @Test
@@ -17,8 +17,8 @@ class PatternsTest {
         StationRegistry registry = new StationRegistry();
         List<String> names = new ArrayList<>();
         registry.subscribe(station -> names.add(station.getName()));
-        registry.add(StationFactory.create(StationType.FREIGHT, "Речица"));
-        assertEquals(List.of("Речица"), names);
+        registry.add(StationFactory.create(StationType.FREIGHT, "????????"));
+        assertEquals(List.of("????????"), names);
     }
 
     @Test

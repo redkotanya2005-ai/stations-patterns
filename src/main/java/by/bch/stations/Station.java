@@ -1,6 +1,6 @@
 package by.bch.stations;
 
-/** Железнодорожная станция: название, тип, число путей. */
+/** Информационный объект станции: название, тип, число путей. */
 public class Station {
     private final String name;
     private final StationType type;
@@ -12,7 +12,15 @@ public class Station {
         this.tracks = tracks;
     }
 
-    public String getName() { return name; }
-    public StationType getType() { return type; }
-    public int getTracks() { return tracks; }
+    public String getName() {
+        return name;
+    }
+
+    public StationType getType() {
+        return type;
+    }
+
+    public int getTracks() {
+        return tracks;
+    }
 }
