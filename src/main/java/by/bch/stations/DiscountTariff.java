@@ -1,6 +1,6 @@
 package by.bch.stations;
 
-/** Льготный тариф: скидка 20 % при партии больше 10 вагонов. */
+/** Льготный тариф: скидка 20 % при парке больше 10 вагонов. */
 public class DiscountTariff implements TariffStrategy {
     @Override
     public double cost(int wagons) {

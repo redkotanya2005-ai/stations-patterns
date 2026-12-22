@@ -1,6 +1,6 @@
 package by.bch.stations;
 
-/** Считает стоимость обработки партии вагонов выбранным тарифом. */
+/** Калькулятор делегирует расчёт стоимости выбранной стратегии. */
 public class TariffCalculator {
     private TariffStrategy strategy;
 

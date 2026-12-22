@@ -1,10 +1,10 @@
 package by.bch.stations;
 
-/** Общие настройки программы. */
+/** Один экземпляр настроек. */
 public class Config {
     private static Config instance;
 
-    private final String divisionName = "Гомельское отделение Белорусской железной дороги";
+    private final String divisionName = "Барановичское отделение Белорусской железной дороги";
 
     private Config() {
     }
@@ -16,5 +16,7 @@ public class Config {
         return instance;
     }
 
-    public String getDivisionName() { return divisionName; }
+    public String getDivisionName() {
+        return divisionName;
+    }
 }

@@ -3,7 +3,7 @@ package by.bch.stations;
 import java.util.ArrayList;
 import java.util.List;
 
-/** Реестр станций. Сообщает подписчикам о новых станциях. */
+/** Список станций. Уведомляет наблюдателей о новой записи. */
 public class StationRegistry {
     private final List<Station> stations = new ArrayList<>();
     private final List<StationListener> listeners = new ArrayList<>();
@@ -19,5 +19,7 @@ public class StationRegistry {
         }
     }
 
-    public List<Station> getStations() { return stations; }
+    public List<Station> getStations() {
+        return new ArrayList<>(stations);
+    }
 }

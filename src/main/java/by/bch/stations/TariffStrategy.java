@@ -1,6 +1,6 @@
 package by.bch.stations;
 
-/** Способ расчёта стоимости обработки вагона. */
+/** Общий способ рассчитать стоимость. */
 public interface TariffStrategy {
     double cost(int wagons);
 }

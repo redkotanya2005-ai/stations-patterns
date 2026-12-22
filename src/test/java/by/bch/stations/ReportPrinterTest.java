@@ -4,23 +4,23 @@ import static org.junit.jupiter.api.Assertions.*;
 import java.util.List;
 import org.junit.jupiter.api.Test;
 
-/** Проверка варианта 1. После вашей правки этот тест должен остаться зелёным. */
+/** ???????? ??????? 1. ????? ?????? ????? ???? ?????? ???????? ???????. */
 class ReportPrinterTest {
-    private final List<Station> stations = List.of(new Station("Речица", StationType.FREIGHT, 8));
+    private final List<Station> stations = List.of(new Station("????????", StationType.FREIGHT, 8));
 
     @Test
     void textFormat() {
-        assertEquals("Речица - 8 путей\n", new ReportPrinter().print(stations, "text"));
+        assertEquals("???????? - 8 ?????\n", new ReportPrinter().print(stations, "text"));
     }
 
     @Test
     void csvFormat() {
-        assertEquals("name;type;tracks\nРечица;FREIGHT;8\n", new ReportPrinter().print(stations, "csv"));
+        assertEquals("name;type;tracks\n????????;FREIGHT;8\n", new ReportPrinter().print(stations, "csv"));
     }
 
     @Test
     void htmlFormat() {
-        assertEquals("<ul>\n<li>Речица (8)</li>\n</ul>\n", new ReportPrinter().print(stations, "html"));
+        assertEquals("<ul>\n<li>???????? (8)</li>\n</ul>\n", new ReportPrinter().print(stations, "html"));
     }
 
     @Test
